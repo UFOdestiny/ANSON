@@ -1,0 +1,31 @@
+# Private code and paper (not released)
+/baselines/
+/analysis/
+/visualization/
+/docs/
+/notes/
+/latex/
+/backup/
+
+# Data, models and outputs (paths come from .env; may be symlinks)
+/models
+/datasets
+/outputs
+/results
+/artifacts
+*.log
+slurm-*.out
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Local config and tools
+.env
+.env.*
+!.env.example
+.vscode/
+.claude/
+.agents/

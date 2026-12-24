@@ -1,0 +1,16 @@
+# Tested with Python 3.11 and the versions below.
+# Data, labels, ANSON and evaluation
+numpy==2.3.5
+pandas==3.0.6
+pyarrow==25.0.1
+scikit-learn==1.9.1
+pyyaml==6.0.3
+math-verify==0.9.0
+torch==2.13.0
+huggingface_hub==1.33.0
+# GPU stages: sampling (vLLM) and teacher-forced replay (transformers)
+transformers==5.10.4
+vllm==0.31.0
+# LLM-assisted labels and the black-box backbone (Anthropic Message Batches)
+anthropic==1.11.0
+# Optional replay speed-up on Hopper GPUs: flash-attn==2.8.3
